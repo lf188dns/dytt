@@ -1,0 +1,15 @@
+{
+ "sites": [
+  {
+   "key": "dytt",
+   "name": "电影天堂",
+   "type": 3,
+   "api": "csp_Dytt",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/main/dytv23.jar;md5;ec8094ed36df000cd2bc528901fb8c4e"
+  }
+ ]
+}
