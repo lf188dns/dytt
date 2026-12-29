@@ -10,7 +10,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://raw.githubusercontent.com/lf188dns/a/main/jv54.txt",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/jv54.txt",
  "spiderTimeout": 30,
  "player": {
   "ijk": {
@@ -182,7 +182,7 @@
    "filterable": 0,
    "timeout": 20,
    "ext": "{\"topic\": \"dytv-q-8f3a2c\"}",
-   "jar": "https://raw.githubusercontent.com/lf188dns/dytt/main/dytv40.jar;md5;d57bf9537bea5e90898bf44525b2ceba"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/main/dytv40.jar;md5;d57bf9537bea5e90898bf44525b2ceba"
   }
  ]
 }
