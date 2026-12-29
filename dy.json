@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "dytt",
-   "name": "电影天堂",
+   "name": "电影天堂·v70",
    "type": 3,
    "api": "csp_Dytt",
    "searchable": 1,
@@ -182,7 +182,7 @@
    "filterable": 0,
    "timeout": 20,
    "ext": "{\"topic\": \"dytv-q-8f3a2c\"}",
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/main/dytv40.jar;md5;d57bf9537bea5e90898bf44525b2ceba"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/dytt/main/dytv70.jar;md5;064165862dac1b4f3d6390e4a5dc685c"
   }
  ]
 }
